@@ -6,7 +6,9 @@ The model layer is responsible for handling data. This includes representing dat
 # The View Layer
 The view layer is responsible for displaying the user interface.
 # The Controller Layer
-The controller layer is responsible for handling user input and interactions.
+ The controller layer is responsible for handling user input and interactions.
+
+***
 
 # Project Structure
 The Model Layer
